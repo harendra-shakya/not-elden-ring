@@ -1,0 +1,53 @@
+* {
+  margin: 0; padding: 0; box-sizing: border-box;
+  user-select: none;
+}
+
+body {
+  background: #000;
+  display: flex; align-items: center; justify-content: center;
+  width: 100vw; height: 100vh;
+  overflow: hidden;
+  font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+  color: #e0d4b8;
+}
+
+#gameCanvas {
+  display: block;
+  cursor: crosshair;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  max-width: 100vw;
+  max-height: 100vh;
+}
+
+#ui-overlay {
+  position: absolute;
+  top: 0; left: 0;
+  pointer-events: none;
+}
+
+/* Loading screen */
+#loading {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: #000;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  z-index: 100;
+  transition: opacity 1s;
+}
+#loading h1 {
+  font-size: 3rem;
+  color: #c8a96e;
+  letter-spacing: 0.3em;
+  text-shadow: 0 0 20px rgba(200,169,110,0.5);
+  margin-bottom: 2rem;
+}
+#loading p {
+  color: #9a8a70;
+  font-size: 0.9rem;
+  letter-spacing: 0.1em;
+}
+
+::-webkit-scrollbar { display: none; }
